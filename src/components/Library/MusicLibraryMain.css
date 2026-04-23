@@ -1,0 +1,41 @@
+.main-content {
+    display: flex;       
+    flex-direction: row; 
+    justify-content: space-between; 
+    gap: 20px;         
+    padding: 20px;
+    align-items: flex-start; 
+}
+
+.search-results, .library-container {
+    flex: 1;          
+    min-width: 300px;   
+}
+
+.library-container {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #0e0908;
+  border-radius: 12px;
+  border: 2px solid #7a43cc; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.library-container h2 {
+  color: #7a43cc;
+  margin-bottom: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.library-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.library-container p {
+  color: #c895e9;
+  font-style: italic;
+}
